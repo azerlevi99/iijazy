@@ -16,7 +16,7 @@ laporan:
   rincian_laporan: "QS. Ali 'Imran ayat 115"
   persenan: "40%"
   target: "✅"
-  nilai: "100"
+  nilai: "100%"
   catatan_laporan: "Mumtaz. Pertahankan prestasinya. Jika bisa, usahakan khatam dalam 1 tahun. Waffaqakallah."
 
 - bulan: Agustus
@@ -27,4 +27,13 @@ laporan:
   target: "✅"
   nilai: "75%"
   catatan_laporan: "Mumtaz. Pertahankan prestasinya. Bulan depan jangan sampai menurun lagi nilainya. Waffaqakallah."
+
+- bulan: September
+  tanggal: "30/09/2026"
+  jenis_laporan: "Tahfiz"
+  rincian_laporan: "QS. Al-An’am ayat 110"
+  persenan: "88%"
+  target: "✅"
+  nilai: "25%"
+  catatan_laporan: "Pertahankan hafalannya. Kualitas hafalannya menurun. Waffaqakallah."
 ---

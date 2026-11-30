@@ -16,7 +16,7 @@ laporan:
   rincian_laporan: "QS. Maryam ayat 38"
   persenan: "29%"
   target: "✅"
-  nilai: "67"
+  nilai: "67%"
   catatan_laporan: "Mumtaz. Pertahankan flow menghafalnya. Perbaiki murojaahnya, dalam sepekan, seluruh hafalan harus muter. Baca dengan cepat (hadr), tapi dengan memperhatikan tajwid. Waffaqakallah."
 
 - bulan: Agustus
@@ -27,4 +27,13 @@ laporan:
   target: "✅"
   nilai: "56%"
   catatan_laporan: "Perbaiki murojaahnya. Waffaqakallah."
+
+- bulan: September
+  tanggal: "30/09/2026"
+  jenis_laporan: "Tahfiz"
+  rincian_laporan: "QS. Asy-Syu’ara ayat 227"
+  persenan: "72%"
+  target: "✅"
+  nilai: "13%"
+  catatan_laporan: "Perbaiki murojaahnya. Terdapat penurunan dalam kualitas hafalannya. Waffaqakallah."
 ---

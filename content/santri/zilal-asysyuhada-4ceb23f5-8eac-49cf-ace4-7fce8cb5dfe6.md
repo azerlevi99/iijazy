@@ -16,7 +16,7 @@ laporan:
   rincian_laporan: "QS. Al-Isra ayat 86"
   persenan: "18%"
   target: "❌"
-  nilai: "83"
+  nilai: "83%"
   catatan_laporan: "Sedikit lagi tercapai targetnya. Perbanyak murojaah agar tidak terlalu lama tersendat di UKJ. Kejar yang tertinggal. Waffaqakallah."
 
 - bulan: Agustus
@@ -27,4 +27,13 @@ laporan:
   target: "✅"
   nilai: "63%"
   catatan_laporan: "Hafalannya mutqinkan lagi. Waffaqakallah."
+
+- bulan: September
+  tanggal: "30/09/2026"
+  jenis_laporan: "Tahfiz"
+  rincian_laporan: "QS. Al-Furqon ayat 20"
+  persenan: "63%"
+  target: "✅"
+  nilai: "63%"
+  catatan_laporan: "Hafalannya mutqinkan lagi. Belum ada peningkatan kualitas hafalan dari bulan sebelumnya. Waffaqakallah."
 ---

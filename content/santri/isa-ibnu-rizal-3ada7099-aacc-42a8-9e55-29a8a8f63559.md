@@ -28,4 +28,13 @@ laporan:
   nilai: "75%"
   catatan_laporan: "Ditingkatkan kembali menghafalnya. Sehari minimal 4 halaman biar aman. Perbanyak murojaah, agar tidak lama di UKJ. Waffaqakallah."
 
+- bulan: September
+  tanggal: "30/09/2026"
+  jenis_laporan: "Tahfiz"
+  rincian_laporan: "QS. Thaha ayat 135"
+  persenan: "38%"
+  target: "❌"
+  nilai: "6%"
+  catatan_laporan: "Ditingkatkan kembali menghafalnya. Sehari minimal 4 halaman biar aman. Perbanyak murojaah, agar tidak lama di UKJ. Perbanyak murojaahnya, kualitas hafalannya sangat menurutn. Waffaqakallah."
+
 ---

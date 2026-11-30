@@ -16,7 +16,7 @@ laporan:
   rincian_laporan: "QS. An-Nahl ayat 128"
   persenan: "12%"
   target: "❌"
-  nilai: "42"
+  nilai: "42%"
   catatan_laporan: "Perbanyak murojaah supaya tidak banyak tersendat di UKJ. Kejar yang tertinggal. Waffaqakallah."
 
 - bulan: Agustus
@@ -26,5 +26,14 @@ laporan:
   persenan: "41%"
   target: "✅"
   nilai: "25%"
+  catatan_laporan: "Perbanyak murojaah kembali. Waffaqakallah."
+
+- bulan: September
+  tanggal: "30/09/2026"
+  jenis_laporan: "Tahfiz"
+  rincian_laporan: "QS. Al-Furqon ayat 20"
+  persenan: "63%"
+  target: "✅"
+  nilai: "31%"
   catatan_laporan: "Perbanyak murojaah kembali. Waffaqakallah."
 ---

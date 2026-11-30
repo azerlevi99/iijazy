@@ -16,7 +16,7 @@ laporan:
   rincian_laporan: "QS. Al-Baqarah ayat 141"
   persenan: "13%"
   target: "❌"
-  nilai: "33"
+  nilai: "33%"
   catatan_laporan: "Murojaah yang banyak. Bagi waktu sebaik mungkin untuk menghafal dan murojaah. Jika hafalan masih 1 juz, dalam sehari harus muter hafalannya. Murojaah bil ghoib, tanpa mushaf, kalo lupa baru lihat. Waffaqakallah."
 
 - bulan: Agustus
@@ -27,4 +27,13 @@ laporan:
   target: "❌"
   nilai: "44%"
   catatan_laporan: "Ini bulan kedua tidak tercapai targetnya. Ulang yang banyak. Wajib menghafal lebih dari 1 halaman untuk mengejar ketertinggalan. Waffaqakallah."
+
+- bulan: September
+  tanggal: "30/09/2026"
+  jenis_laporan: "Tahfiz"
+  rincian_laporan: "QS. Al-Baqarah ayat 274"
+  persenan: "29%"
+  target: "❌"
+  nilai: "75%"
+  catatan_laporan: "Ini bulan ketiga tidak tercapai targetnya. Ulang yang banyak. Wajib menghafal lebih dari 1 halaman untuk mengejar ketertinggalan. Waffaqakallah."
 ---

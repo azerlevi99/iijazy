@@ -16,7 +16,7 @@ laporan:
   rincian_laporan: "QS. Ghafir ayat 33"
   persenan: "130%"
   target: "✅"
-  nilai: "83"
+  nilai: "83%"
   catatan_laporan: "Mumtaz, murojaahnya ditingkatkan kembali. Usahakan semua hafalan harus diputar dalam 1 pekan. Usahakan khatam di semester ini. Waffaqakallah."
 
 - bulan: Agustus
@@ -26,6 +26,15 @@ laporan:
   persenan: "378%"
   target: "✅"
   nilai: "88%"
+  catatan_laporan: "Mumtaz. Murojaahnya tetap dijaga. Satu pekan harus khatam. Waffaqakallah."
+
+- bulan: September
+  tanggal: "30/09/2026"
+  jenis_laporan: "Tahfiz"
+  rincian_laporan: "QS. An-Nas ayat 6"
+  persenan: "214%"
+  target: "✅"
+  nilai: "81%"
   catatan_laporan: "Mumtaz. Murojaahnya tetap dijaga. Satu pekan harus khatam. Waffaqakallah."
 ---
 

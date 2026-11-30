@@ -16,7 +16,7 @@ laporan:
   rincian_laporan: "QS. An-Nisa ayat 23"
   persenan: "50%"
   target: "✅"
-  nilai: "100"
+  nilai: "100%"
   catatan_laporan: "Mumtaz, pertahankan prestasinya dan hafalannya. Usahakan khatam dalam 1 tahun. Waffaqakallah."
 
 - bulan: Agustus
@@ -27,4 +27,13 @@ laporan:
   target: "✅"
   nilai: "94%"
   catatan_laporan: "Mumtaz, pertahankan prestasinya dan hafalannya, walaupun ada penurunan di kualitas hafalannya. Usahakan khatam dalam 1 tahun. Waffaqakallah."
+
+- bulan: September
+  tanggal: "30/09/2026"
+  jenis_laporan: "Tahfiz"
+  rincian_laporan: "QS. Yusuf ayat 52"
+  persenan: "151%"
+  target: "✅"
+  nilai: "88%"
+  catatan_laporan: "Mumtaz, pertahankan prestasinya dan hafalannya, walaupun ada penurunan di kualitas hafalannya. Usahakan khatam di tahun pelajaran ini. Waffaqakallah."
 ---
