@@ -27,8 +27,8 @@ draft: false
         </td>
         <td>Affan Ahzami Rahmat</td>
         <td>8</td>
-        <td>QS. Ali 'Imran ayat 148</td>
-        <td>53%</td>
+        <td>QS. An-Nisa ayat 23</td>
+        <td>91%</td>
         <td><span class= "tidak-tercapai">Tidak tercapai</span></td>
         <td>31%</td>
       </tr>
@@ -38,8 +38,8 @@ draft: false
         </td>
         <td>Avril Calviandt Sabda Muhammad</td>
         <td>7</td>
-        <td>QS. At-Tahrim ayat 12</td>
-        <td>234%</td>
+        <td>QS. An-Nas ayat 6</td>
+        <td>238%</td>
         <td><span class= "tercapai">Tercapai</span></td>
         <td>31%</td>
       </tr>
@@ -50,7 +50,7 @@ draft: false
         <td>Daffa Maulfi Sadath</td>
         <td>7</td>
         <td>QS. An-Nas ayat 6</td>
-        <td>268%</td>
+        <td>238%</td>
         <td><span class= "tercapai">Tercapai</span></td>
         <td>81%</td>
       </tr>
@@ -60,8 +60,8 @@ draft: false
         </td>
         <td>Hanzholah Anshori</td>
         <td>7</td>
-        <td>QS. Al-Jatsiyah ayat 37</td>
-        <td>188%</td>
+        <td>QS. Al-Hadid ayat 29</td>
+        <td>194%</td>
         <td><span class="tercapai">Tercapai</span></td>
         <td>6%</td>
       </tr>
@@ -71,8 +71,8 @@ draft: false
         </td>
         <td>Isa Ibnu Rizal</td>
         <td>7</td>
-        <td>QS. Al-Furqon ayat 67 </td>
-        <td>81%</td>
+        <td>QS. Al-'Ankabut ayat 9</td>
+        <td>94%</td>
         <td><span class="tidak-tercapai">Tidak Tercapai</span></td>
         <td>0%</td>
       </tr>
@@ -82,7 +82,7 @@ draft: false
         </td>
         <td>Maulana Adlu Insan Fathan</td>
         <td>7</td>
-        <td>QS. As-Sajdah ayat 20</td>
+        <td>QS. Fathir ayat 11</td>
         <td>121%</td>
         <td><span class="tercapai">Tercapai</span></td>
         <td>13%</td>
@@ -93,7 +93,7 @@ draft: false
         </td>
         <td>Muhamad Samil Basayef</td>
         <td>7</td>
-        <td>QS. Al-Qashash ayat 43</td>
+        <td>QS. Ar-Rum ayat 32</td>
         <td>101%</td>
         <td><span class="tercapai">Tercapai</span></td>
         <td>0%</td>
@@ -104,8 +104,8 @@ draft: false
         </td>
         <td>Muhammad Aidir Ar Rahman</td>
         <td>8</td>
-        <td>QS. Al-An’am ayat 110</td>
-        <td>128%</td>
+        <td>QS. Al-Anfal ayat 40</td>
+        <td>126%</td>
         <td><span class="tercapai">Tercapai</span></td>
         <td>44%</td>
       </tr>
@@ -115,8 +115,8 @@ draft: false
         </td>
         <td>Muhammad Ikhsan Syakir</td>
         <td>8</td>
-        <td>QS. Ali 'Imran ayat 91</td>
-        <td>48%</td>
+        <td>QS. Ali 'Imran ayat 178</td>
+        <td>89%</td>
         <td><span class="tidak-tercapai">Tidak Tercapai</span></td>
         <td>13%</td>
       </tr>
@@ -126,8 +126,8 @@ draft: false
         </td>
         <td>Nuskhi Khasyina</td>
         <td>8</td>
-        <td>QS. Al-Maidah ayat 42</td>
-        <td>89%</td>
+        <td>QS. Al-An’am ayat 79</td>
+        <td>94%</td>
         <td><span class="tidak-tercapai">Tidak Tercapai</span></td>
         <td>19%</td>
       </tr>
@@ -137,8 +137,8 @@ draft: false
         </td>
         <td>Zilal Assyuhada'</td>
         <td>7</td>
-        <td>QS. Al-Qashash ayat 77</td>
-        <td>104%</td>
+        <td>QS. As-Sajdah ayat 30</td>
+        <td>108%</td>
         <td><span class="tercapai">Tercapai</span></td>
         <td>19%</td>
       </tr>
@@ -148,8 +148,8 @@ draft: false
         </td>
         <td>Zilal Ropi Koin</td>
         <td>8</td>
-        <td>QS. Maryam ayat 38</td>
-        <td>240%</td>
+        <td>QS. Al-Mu'minun ayat 27</td>
+        <td>238%</td>
         <td><span class="tercapai">Tercapai</span></td>
         <td>75%</td>
       </tr>
