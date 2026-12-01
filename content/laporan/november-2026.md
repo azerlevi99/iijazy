@@ -176,34 +176,34 @@ draft: false
     <tbody>
      <tr>
         <td> Tahfizh </td>
-        <td>Ang. 7: QS. An-Nur ayat 59 - Al-Qashash ayat 35 <br> Ang. 8: QS. An-Nisa ayat 114 - QS. Al-An'am ayat 8 </td>
+        <td> Ang. 7: Al-Qashash ayat 36 - Ar-Rum ayat 15 <br> Ang. 8: QS. Al-An'am ayat 9 - QS. Al-An'am ayat 165 </td>
         <td>(Individual, terlampir)</td>
         <td>Ust. Ainun Hakim, S.Pd.</td>
-        <td>24/26</td>
+        <td>19/25</td>
         <td>-</td>
       </tr>
        <tr>
         <td> Tahfizh </td>
-        <td>Ang. 7: QS. An-Nur ayat 59 - Al-Qashash ayat 35 <br> Ang. 8: QS. An-Nisa ayat 114 - QS. Al-An'am ayat 8 </td>
+        <td> Ang. 7: Al-Qashash ayat 36 - Ar-Rum ayat 15 <br> Ang. 8: QS. Al-An'am ayat 9 - QS. Al-An'am ayat 165  </td>
         <td>(Individual, terlampir)</td>
         <td>Ust. Teuku Reza Pahlevi</td>
-        <td>25/26</td>
+        <td>24/25</td>
         <td>-</td>
       </tr>
       <tr>
         <td> Bahasa Arab 1 </td>
-        <td>Mahmuz - Pembagian kalam</td>
-        <td>42%</td>
+        <td></td>
+        <td></td>
         <td>Ust. Teuku Reza Pahlevi</td>
-        <td>12/13</td>
+        <td>11/13</td>
         <td>-</td>
       </tr>
       <tr>
         <td> Bahasa Arab 3 </td>
-        <td>Af'al Naqishah - Af'al Muqarabah</td>
-        <td>10%</td>
+        <td></td>
+        <td></td>
         <td>Ust. Teuku Reza Pahlevi</td>
-        <td>9/9</td>
+        <td>8/8</td>
         <td>-</td>
       </tr>
       <tr>
