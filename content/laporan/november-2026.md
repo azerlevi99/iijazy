@@ -1,7 +1,7 @@
 ---
-title: "Laporan Bulanan Kegiatan & Keuangan - Agustus 2026"
-date: 2026-10-01T17:00:00+07:00
-periode: "Oktober 2026"
+title: "Laporan Bulanan Kegiatan & Keuangan - November 2026"
+date: 2026-11-01T17:00:00+07:00
+periode: "November 2026"
 draft: false
 ---
 
